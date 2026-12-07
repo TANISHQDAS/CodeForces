@@ -6,14 +6,14 @@
 
 | Total Problems | Topics |
 |---|---|
-| 157 | 25 |
+| 158 | 25 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (1)
-- [Uncategorized](#uncategorized) (22)
+- [Uncategorized](#uncategorized) (23)
 - [binary search](#binary-search) (3)
 - [bitmasks](#bitmasks) (7)
 - [brute force](#brute-force) (23)
@@ -59,6 +59,7 @@
 | 2276A | [Perfect Sandwiches](https://codeforces.com/contest/2276/problem/A) | Unrated | [Python 3](https://github.com/TANISHQDAS/CodeForces/blob/HEAD/2276/A%20-%20Perfect%20Sandwiches/solution.py) |
 | 2276B | [Replace and Compress](https://codeforces.com/contest/2276/problem/B) | Unrated | [Python 3](https://github.com/TANISHQDAS/CodeForces/blob/HEAD/2276/B%20-%20Replace%20and%20Compress/solution.py) |
 | 2276C | [Subarrays](https://codeforces.com/contest/2276/problem/C) | Unrated | [Python 3](https://github.com/TANISHQDAS/CodeForces/blob/HEAD/2276/C%20-%20Subarrays/solution.py) |
+| 2286A | [Minutes Before the New Year](https://codeforces.com/contest/2286/problem/A) | Unrated | [Kotlin 1.7](https://github.com/TANISHQDAS/CodeForces/blob/HEAD/2286/A%20-%20Minutes%20Before%20the%20New%20Year/solution.txt) |
 | 106465A | [Balls](https://codeforces.com/contest/106465/problem/A) | Unrated | [Python 3](https://github.com/TANISHQDAS/CodeForces/blob/HEAD/106465/A%20-%20Balls/solution.py) |
 | 106628A | [Remaining Towers](https://codeforces.com/contest/106628/problem/A) | Unrated | [Python 3](https://github.com/TANISHQDAS/CodeForces/blob/HEAD/106628/A%20-%20Remaining%20Towers/solution.py) |
 | 106628B | [Safe Rotations](https://codeforces.com/contest/106628/problem/B) | Unrated | [Python 3](https://github.com/TANISHQDAS/CodeForces/blob/HEAD/106628/B%20-%20Safe%20Rotations/solution.py) |
