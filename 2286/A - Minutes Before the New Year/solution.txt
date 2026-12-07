@@ -1,0 +1,6 @@
+fun main() {
+ repeat(readLine()!!.toInt()) {
+  val (a,b)=readLine()!!.split(" ").map { it.toInt() }
+  println((23-a)*60+(60-b))
+ }
+}
